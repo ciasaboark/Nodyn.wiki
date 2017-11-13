@@ -14,7 +14,7 @@ If enabled the asset list will show every asset, regardless of that asset's stat
 #### Default `<none>`
 This setting is disabled if `Show assets of every status` is enabled.  This setting controls which assets show in the asset list.  This setting can be useful if you wish to hide assets that have been archived or those out for repair.
 
-***Note*** This preference is only viable once Nodyn has successfully synced with the backend system at least once.  If no groups are displayed please make sure to manually sync with the backend system.
+***Note*** This preference is only viable once Nodyn has successfully synced with the backend system at least once.  If no statuses are displayed please make sure to manually sync with the backend system.
 
 ***Note*** This setting does not limit which status are allowed to be checked out.  See `Allowed status` setting for more information.
 
@@ -28,4 +28,4 @@ If enabled the asset status will not be considered during check-out.
 #### Default `<none>`
 This setting is disabled if `Allow checkouts of every asset status` is enabled.  This setting controls which asset statuses are considered viable for check-out.  Asset check-ins are not affected by this setting.  If a user scans an asset with a prohibited status they will receive a warning that the asset can not be checked out.
 
-***Note*** This preference is only viable once Nodyn has successfully synced with the backend system at least once.  If no groups are displayed please make sure to manually sync with the backend system.
+***Note*** This preference is only viable once Nodyn has successfully synced with the backend system at least once.  If no statuses are displayed please make sure to manually sync with the backend system.
